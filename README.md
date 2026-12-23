@@ -1,27 +1,28 @@
+# SEC321L Lab 12 - Software Documentation
 
-# SEC321L - Lab 11
-## Refactoring and Code Optimization
+## Lab Title
+Software Documentation I: User Manuals & Java API Documentation
 
-**Course:** Software Construction Lab (Java)  
-**Lab Number:** 11  
-**Student:** Hafsa Khan Mazhar Ul Haq  
-**Roll Number:** 28
+## Objectives
+- Add Javadoc comments to public methods.
+- Generate HTML API documentation using Maven.
+- Understand the difference between user manuals and API documentation.
 
-### Objective
-To identify code smells and apply refactoring techniques to improve code readability and maintainability.
-
-### Tasks Completed
-- Identified magic numbers and multiple responsibilities.
-- Applied Extract Method refactoring.
-- Replaced magic numbers with named constants.
-- Executed JUnit tests for verification.
-
-### Technologies Used
-- Java 17
-- Apache Maven
-- JUnit 5
+## Tools Used
+- Java JDK 17
 - Visual Studio Code
+- Apache Maven
 - Git and GitHub
 
-### Main File
-`src/main/java/FineCalculator.java`
+## Project
+Library Management System
+
+## Generate API Documentation
+Run the following command:
+
+mvn javadoc:javadoc
+
+## Output
+Generated HTML API documentation is available in:
+
+target/reports/apidocs/index.html
